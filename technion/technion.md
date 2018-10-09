@@ -29,7 +29,7 @@ The environment scene is provided by [PolyPixel](https://www.polypixel3d.com/).
 ## How to Get It
 
 ### Windows
-* [Build it](technion/build_FSTDriverless_windows)
+* [Build it](build_FSTDriverless_windows)
 
 ## How to Use It
 
@@ -50,8 +50,8 @@ Using imitation learning, we trained a deep learning model to steer a Formula St
 
 ### Gathering training data
 
-We added a few [graphic features](technion/graphic_features) to ease the procedure of recording data.  
-You can change the positions of the cameras using [this](technion/cameras_positioning) tutorial.  
+We added a few [graphic features](graphic_features) to ease the procedure of recording data.  
+You can change the positions of the cameras using [this](cameras_positioning) tutorial.  
 
 There are two ways you can generate training data from AirSim for deep learning. The easiest way is to simply press the record button on the lower right corner. This will start writing pose and images for each frame. The data logging code is pretty simple and you can modify it to your heart's desire.
 
