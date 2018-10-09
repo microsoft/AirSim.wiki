@@ -24,9 +24,9 @@ To change the position of the camera that is responsible for recording data, sel
 In line 43, change the values of the relative location vector of the camera_front_center_base_ to be (-29.7, 0, 78.8).  
 In our case, this is exactly the position of the upper pole in the chassis.  
 
-![code screenshot](images/technion/recording_distance_code.PNG)  
+![code screenshot](images/technion/recording_distance_code.png)  
 
-![code screenshot](images/technion/recording_camera_position_marked.PNG)  
+![code screenshot](images/technion/recording_camera_position_marked.png)  
 *The position of our camera, marked with a white arrow*  
 
 ### Tip  
