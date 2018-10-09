@@ -5,7 +5,7 @@ To view AirSim git and the original README, please go to [AirSim git](https://gi
 This project is about training and implementing self-driving algorithm for Formula Student Driverless competitions. In such competitions, a formula race car, designed and built by students, is challenged to drive through previously unseen tracks that are marked by traffic cones.  
 We present a simulator for formula student car and the environment of a driverless competition. The simulator is based on AirSim.  
 
-![technion_formula_car](../images/technion/technion_formula_car.png)  
+![technion_formula_car](images/technion/technion_formula_car.png)  
 *The Technion Formula Student car. Actual car (left), simulated car (right)*  
 
 AirSim is a simulator for drones, cars and more built on Unreal Engine. It is open-source, cross platform and supports hardware-in-loop with popular flight controllers such as PX4 for physically and visually realistic simulations. It is developed as an Unreal plugin that can simply be dropped in to any Unreal environment you want.  
