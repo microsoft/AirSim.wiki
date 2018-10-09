@@ -3,7 +3,7 @@ Welcome to the AirSim wiki!
 This wiki contains community contributed documentation. For core AirSim documentation please start with [readme](https://github.com/Microsoft/AirSim).
 
 **Contributed Content**
-- [Using AirSim to train Formula Student Technion car](technion/README)
+- [Using AirSim to train Formula Student Technion car](technion/technion)
 - [Building a hexacopter](hexacopter)
 - [MoveOnPath demo](moveOnPath-demo)
 - [Building point clouds](Point-Clouds)
