@@ -16,7 +16,7 @@ The model of the Formula Student Technion car is provided by [Ryan Pourati](http
 
 The environment scene is provided by [PolyPixel](https://www.polypixel3d.com/).
 
-![imitation learning](../images/technion/imitation_learning_real_example.gif)  
+![imitation learning](images/technion/imitation_learning_real_example.gif)  
 *Driving in real-world using trained imitation learning model, based on AirSim data only*  
 
 ## Prerequisites
@@ -42,7 +42,7 @@ If you have a steering wheel (Logitech G920) as shown below, you can manually co
 
 [More details](https://github.com/Microsoft/AirSim/blob/master/docs/steering_wheel_installation.md)
 
-![steering_wheel](../images/steering_wheel.gif)
+![steering_wheel](images/steering_wheel.gif)
 
 ### Steering the car using imitation learning
 
@@ -55,7 +55,7 @@ You can change the positions of the cameras using [this](cameras_positioning.md)
 
 There are two ways you can generate training data from AirSim for deep learning. The easiest way is to simply press the record button on the lower right corner. This will start writing pose and images for each frame. The data logging code is pretty simple and you can modify it to your heart's desire.
 
-![record screenshot](../images/technion/recording_button_small.png)
+![record screenshot](images/technion/recording_button_small.png)
 
 A better way to generate training data exactly the way you want is by accessing the APIs. This allows you to be in full control of how, what, where and when you want to log data. 
 

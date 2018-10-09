@@ -13,9 +13,9 @@ To change the distance of the camera that follows the car, select the file SimMo
 In line 309, change the value follow_distance: to move closer, increase this number and to move farther, decrease this number.  
 In our project, we used the value -3.0.  
 
-![code screenshot](../images/technion/follow_distance_code.png)  
+![code screenshot](images/technion/follow_distance_code.png)  
 
-![changes screenshot](../images/technion/car_demonstration_follow.png)  
+![changes screenshot](images/technion/car_demonstration_follow.png)  
 *Before and after changing the following distance*  
 
 ## Recording data  
@@ -24,9 +24,9 @@ To change the position of the camera that is responsible for recording data, sel
 In line 43, change the values of the relative location vector of the camera_front_center_base_ to be (-29.7, 0, 78.8).  
 In our case, this is exactly the position of the upper pole in the chassis.  
 
-![code screenshot](../images/technion/recording_distance_code.PNG)  
+![code screenshot](images/technion/recording_distance_code.PNG)  
 
-![code screenshot](../images/technion/recording_camera_position_marked.PNG)  
+![code screenshot](images/technion/recording_camera_position_marked.PNG)  
 *The position of our camera, marked with a white arrow*  
 
 ### Tip  
