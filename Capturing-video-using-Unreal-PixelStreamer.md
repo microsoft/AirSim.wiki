@@ -1,4 +1,4 @@
-The simGetImage python API causes the visuals to freeze while each image is captured, which is hard to look at, but there is another way to capture AirSim video using the new Unreal [PixelStreamer](https://docs.unrealengine.com/en-US/Platforms/PixelStreaming/PixelStreamingIntro/index.html).  If you simply follow the instructions on that page an enable Pixel Streaming feature in your AirSim Unreal environment then you can do this.
+The simGetImage python API causes the visuals to freeze while each image is captured, which is hard to look at, but there is another way to capture AirSim video using the new Unreal [PixelStreamer](https://docs.unrealengine.com/en-US/Platforms/PixelStreaming/PixelStreamingIntro/index.html).  If you simply follow the instructions on that page and enable Pixel Streaming feature in your AirSim Unreal environment then you can get the following result.
 
 See [demo video](https://1drv.ms/v/s!AoS-ymEfLuCLre8AfmDP6wIpVRQYZQ).
 ![image](https://raw.githubusercontent.com/wiki/microsoft/AirSim/images/pixel_streaming.png)
