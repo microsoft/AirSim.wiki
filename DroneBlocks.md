@@ -1,6 +1,6 @@
 ## Building Spherical Panoramas using DroneBlocks and AirSim
 
-Here's a really awesome video by Dennis Baldwin showing how he has connected
+Here's a [really awesome video](https://www.youtube.com/watch?v=mR-CgeX0Zqg) by Dennis Baldwin showing how he has connected
 [DroneBlocks](https://www.droneblocks.io/) to AirSim. In this demo he programs a flight to capture a
 series of images that can then be stitched together to create a virtual 360 panorama of the
 mountain landscape scene.
