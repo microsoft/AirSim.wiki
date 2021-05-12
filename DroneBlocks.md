@@ -17,4 +17,7 @@ Then he uses [krpano](https://krpano.com/home/) to publish that as a a website.
 See the [resulting website](http://droneblocks.s3.amazonaws.com/airsim-panorama/tour.html) where you
 can move the camera around with your move to view the full 360 spherical panorama.
 
+Drones are often used to do this exact thing in the real world, so it is super cool to see that you
+can now simulate the entire process using AirSim and DroneBlocks.
+
 Very cool.
