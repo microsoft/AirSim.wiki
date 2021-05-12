@@ -3,7 +3,8 @@ Welcome to the AirSim wiki!
 This wiki contains community contributed documentation. For core AirSim documentation please start with [readme](https://github.com/Microsoft/AirSim).
 
 **Contributed Content**
-- [Capturing video using Unreal PixelStreamer](https://github.com/microsoft/AirSim/wiki/Capturing-video-using-Unreal-PixelStreamer)
+- [Building Spherical Panoramas using DroneBlocks and AirSim](droneblocks)
+- [Capturing video using Unreal PixelStreamer](Capturing-video-using-Unreal-PixelStreamer)
 - [Using AirSim to train Formula Student Technion car](technion)
 - [Building a hexacopter](hexacopter)
 - [MoveOnPath demo](moveOnPath-demo)
