@@ -1,4 +1,4 @@
-Ever wanted to capture a bunch of top-down pictures of a certain location?  Well the `AirSimClient` Python API makes this really simple.  See the [code available here](https://github.com/Microsoft/AirSim/blob/master/PythonClient/survey.py).
+Ever wanted to capture a bunch of top-down pictures of a certain location?  Well the `AirSimClient` Python API makes this really simple.  See the [code available here](https://github.com/microsoft/AirSim/blob/master/PythonClient/multirotor/survey.py).
 
 ![survey](images/survey.png)
 
